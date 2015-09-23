@@ -51,4 +51,4 @@ The callback must return a string.<br>
 `$_SESSION["columns"]["users"] = isset($_SESSION["columns"]["users"]) ? $_SESSION["columns"]["users"] : $users->__available_columns__ ;`<br>
 ***
 `$config['dateformat'] = "%d-%m-%Y";`<br>
-dateformat is optional, default "%d-%m-%Y". Sets the date format you want returned when using TO_CHAR (MySQL) or DATE_FORMAT (Oracle).
+**dateformat** is optional, default "%d-%m-%Y". Sets the date format you want returned when using TO_CHAR (MySQL) or DATE_FORMAT (Oracle).
